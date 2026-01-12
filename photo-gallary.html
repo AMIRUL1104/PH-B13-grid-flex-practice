@@ -4,6 +4,69 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 20px auto;
+        border: 4px solid teal;
+        padding: 20px;
+        display: grid;
+        gap: 10px;
+        grid-template-columns: repeat(6, 1fr);
+        grid-template-rows: repeat(8, 1fr);
+      }
+      /* .container div {
+        width: 250px;
+        height: 250px;
+      } */
+      .large-layout {
+        grid-column: span 2;
+        grid-row: span 3;
+      }
+      .normal-layout {
+        grid-column: span 2;
+        grid-row: span 1;
+      }
+      .small {
+        grid-column: span 2;
+        grid-row: span 1;
+      }
+      .friend {
+        grid-column: span 4;
+        grid-row: span 2;
+      }
+      .half {
+        grid-column: span 4;
+        grid-row: span 2;
+      }
+      .last {
+        grid-column: span 6;
+        grid-row: span 2;
+      }
+
+      div img {
+        width: 100%;
+        height: 100%;
+      }
+    </style>
   </head>
-  <body></body>
+  <body>
+    <div class="container">
+      <div class="large-layout"><img src="./images/A.jpg" alt="image" /></div>
+      <div class="small"><img src="./images/B.jpg" alt="image" /></div>
+      <div class="small"><img src="./images/I.jpg" alt="image" /></div>
+      <div class="friend"><img src="./images/C.jpg" alt="image" /></div>
+      <div class="half"><img src="./images/F.jpg" alt="image" /></div>
+
+      <div class="large-layout"><img src="./images/E.jpg" alt="image" /></div>
+      <div class="normal-layout"><img src="./images/G.jpg" alt="image" /></div>
+      <div class="normal-layout"><img src="./images/H.jpg" alt="image" /></div>
+      <div class="last"><img src="./images/K.jpg" alt="image" /></div>
+    </div>
+  </body>
 </html>
